@@ -1,10 +1,10 @@
 {
   "published_urls": [
     "https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/",
-    "https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/ingredients/",
-    "https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/how-to-use/",
-    "https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/daily-routine/",
-    "https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/ayurvedic-formula/"
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-complete-family-care-gift-hamper/",
+    "https://www.kamalshreeherbal.com.np/product/shree-herbal-honey-almond-body-lotion-230ml/",
+    "https://www.kamalshreeherbal.com.np/product/shree-herbal-eggprotein-shampoo-hair-therapy-500ml/",
+    "https://www.kamalshreeherbal.com.np/product/shree-herbal-body-massage-oil-relief-refreshment-100ml/"
   ],
   "history": [
     {
@@ -15,27 +15,27 @@
     },
     {
       "date": "2026-12-23",
-      "name": "Rani Neem Herbal Toothpaste (Complete Oral Care - Tightens Gums & Fights Germs 175g)",
-      "file": "products/ingredients.md",
-      "url": "https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/ingredients/"
+      "name": "Kamal Shree Herbal Complete Family Care Gift Hamper (Full Ayurvedic Range)",
+      "file": "products/kamal-shree-complete-family-care-gift-hamper.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-complete-family-care-gift-hamper/"
     },
     {
       "date": "2026-12-23",
-      "name": "Rani Neem Herbal Toothpaste (Complete Oral Care - Tightens Gums & Fights Germs 175g)",
-      "file": "products/how-to-use.md",
-      "url": "https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/how-to-use/"
+      "name": "Shree Herbal Honey Body Lotion (Honey Almond Intense Moisturizer 230ml)",
+      "file": "products/shree-herbal-honey-almond-body-lotion-230ml.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/shree-herbal-honey-almond-body-lotion-230ml/"
     },
     {
       "date": "2026-12-23",
-      "name": "Rani Neem Herbal Toothpaste (Complete Oral Care - Tightens Gums & Fights Germs 175g)",
-      "file": "products/daily-routine.md",
-      "url": "https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/daily-routine/"
+      "name": "Shree Herbal Eggprotein Shampoo (Hair Therapy - Silky & Smooth 500ml)",
+      "file": "products/shree-herbal-eggprotein-shampoo-hair-therapy-500ml.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/shree-herbal-eggprotein-shampoo-hair-therapy-500ml/"
     },
     {
       "date": "2026-12-23",
-      "name": "Rani Neem Herbal Toothpaste (Complete Oral Care - Tightens Gums & Fights Germs 175g)",
-      "file": "products/ayurvedic-formula.md",
-      "url": "https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/ayurvedic-formula/"
+      "name": "Shree Herbal श्री मालिस तेल (Body Massage Oil - Relief & Refreshment 100ml)",
+      "file": "products/shree-herbal-body-massage-oil-relief-refreshment-100ml.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/shree-herbal-body-massage-oil-relief-refreshment-100ml/"
     }
   ]
 }

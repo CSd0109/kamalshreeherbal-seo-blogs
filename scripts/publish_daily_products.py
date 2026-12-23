@@ -139,7 +139,7 @@ def scrape_product(url: str, cfg: dict) -> dict | None:
         offers = prod_ld.get("offers", {})
         if isinstance(offers, list) and offers:
             offers = offers[0]
-        if isinstance(offers, dict) and offers.get("price"):
+        if isinstance(offers, dict) and offers.get("price") and re.search(r"\d", str(offers["price"])):
             cur = offers.get("priceCurrency", "NPR")
             price_str = f"{cur} {offers['price']}"
         if not price_str:
@@ -437,6 +437,10 @@ def main() -> None:
             continue
         if url_filter and url_filter not in u:
             continue
+        if url_filter == "/product/":
+            segs = [s for s in urllib.parse.urlparse(u).path.strip("/").split("/") if s]
+            if len(segs) != 2:
+                continue
         if any(ex in low for ex in exclude_patterns):
             continue
         if low.endswith(skip_suffixes):
