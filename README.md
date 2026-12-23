@@ -1,32 +1,29 @@
-# Kamal Shree Herbal — Handcrafted Nepali Ayurvedic Soap & Herbal Hair Care Guides
+# Kamal Shree Herbal — Handcrafted Ayurvedic Soaps, Hair Oils & Herbal Product Guides in Nepal
 
 Official Website: **[https://www.kamalshreeherbal.com.np/](https://www.kamalshreeherbal.com.np/)**
 
-This open documentation repository hosts structured, Nepal-focused guides, comparison tables, FAQs, and JSON-LD schema resources built from real search insights for **Kamal Shree Herbal**.
+Automated daily SEO content & product guide repository for **Kamal Shree Herbal** — publishing **5 real product guides + 1 pillar SEO blog every day at 8:00 AM Nepal Time**.
 
 ---
 
-## Published SEO Guides (`blogs/`)
+## Latest Product SEO Guides (5 live — [View Full Index](./PRODUCTS_INDEX.md))
 
-| Guide Title | Primary Topic | Read Guide |
-|---|---|---|
-| **Herbal Hair Growth & Ayurvedic Soap Routine in Nepal (2026 Natural Care Guide)** | `herbal hair growth soap` | [Read Markdown](./blogs/natural-herbal-hair-care-and-ayurvedic-soap-guide-nepal.md) |
-
----
-
-## Upcoming Content Roadmap
-
-See [`BLOG_ROADMAP.md`](./BLOG_ROADMAP.md) and [`blog_queue.json`](./blog_queue.json) for the full prioritized content plan.
-
-| # | Target Topic | Official Resource Page |
-|---:|---|---|
-| 1 | `herbal hair growth soap` | [https://www.kamalshreeherbal.com.np/product?category=Herbal%20Shampoos%20%26%20Hair%20Care](https://www.kamalshreeherbal.com.np/product?category=Herbal%20Shampoos%20%26%20Hair%20Care) |
-| 2 | `rosemary hair growth oil benefits nepal` | [https://www.kamalshreeherbal.com.np/blogs/himalayan-rosemary-hair-growth-oil-guide/](https://www.kamalshreeherbal.com.np/blogs/himalayan-rosemary-hair-growth-oil-guide/) |
-| 3 | `neem ayurvedic soap benefits for acne nepal` | [https://www.kamalshreeherbal.com.np/product/kamal-shree-neem-daily-wash-ayurvedic-soap/](https://www.kamalshreeherbal.com.np/product/kamal-shree-neem-daily-wash-ayurvedic-soap/) |
-| 4 | `multani mitti soap benefits for oily skin` | [https://www.kamalshreeherbal.com.np/blogs/kamal-shree-daily-wash-multani-mitti-clarifying-soap-100g](https://www.kamalshreeherbal.com.np/blogs/kamal-shree-daily-wash-multani-mitti-clarifying-soap-100g) |
-| 5 | `herbal shampoo price in nepal` | [https://www.kamalshreeherbal.com.np/product?category=Herbal%20Shampoos%20%26%20Hair%20Care](https://www.kamalshreeherbal.com.np/product?category=Herbal%20Shampoos%20%26%20Hair%20Care) |
-| 6 | `coffee scrub soap benefits for glowing skin` | [https://www.kamalshreeherbal.com.np/blogs/kamal-shree-daily-wash-coffee-scrub-soap-100g](https://www.kamalshreeherbal.com.np/blogs/kamal-shree-daily-wash-coffee-scrub-soap-100g) |
+| Date | Product | Price in Nepal | Guide | Official Page |
+|---|---|---|---|---|
+| 2026-12-23 | **Rani Neem Herbal Toothpaste (Complete Oral Care - Tightens Gums & Fights Germs 175g)** | NPR 195 | [Read Guide](./products/ayurvedic-formula.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/ayurvedic-formula/) |
+| 2026-12-23 | **Rani Neem Herbal Toothpaste (Complete Oral Care - Tightens Gums & Fights Germs 175g)** | NPR 195 | [Read Guide](./products/daily-routine.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/daily-routine/) |
+| 2026-12-23 | **Rani Neem Herbal Toothpaste (Complete Oral Care - Tightens Gums & Fights Germs 175g)** | NPR 195 | [Read Guide](./products/how-to-use.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/how-to-use/) |
+| 2026-12-23 | **Rani Neem Herbal Toothpaste (Complete Oral Care - Tightens Gums & Fights Germs 175g)** | NPR 195 | [Read Guide](./products/ingredients.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/ingredients/) |
+| 2026-12-23 | **Rani Neem Herbal Toothpaste (Complete Oral Care - Tightens Gums & Fights Germs 175g)** | NPR 195 | [Read Guide](./products/rani-neem-herbal-toothpaste-175g-complete-oral-care.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/) |
 
 ---
 
-Visit **[Kamal Shree Herbal](https://www.kamalshreeherbal.com.np/)** for official product details, updated services, and direct inquiries.
+## Pillar Buying Guides & Blogs (1 live in `blogs/`)
+
+| Date | Guide Title | Primary Keyword | Read |
+|---|---|---|---|
+| 2026-12-22 | **Herbal Hair Growth & Ayurvedic Soap Routine in Nepal (2026 Natural Care Guide)** | `herbal hair growth soap` | [Read Guide](./blogs/natural-herbal-hair-care-and-ayurvedic-soap-guide-nepal.md) |
+
+---
+
+Visit **[Kamal Shree Herbal](https://www.kamalshreeherbal.com.np/)** for live inventory, verified Nepal pricing, and direct inquiries.

@@ -1,0 +1,14 @@
+{
+  "repo": "kamalshreeherbal-seo-blogs",
+  "cron": "23 2 * * *",
+  "brand": "Kamal Shree Herbal",
+  "subtitle": "Handcrafted Ayurvedic Soaps, Hair Oils & Herbal Product Guides in Nepal",
+  "site_url": "https://www.kamalshreeherbal.com.np/",
+  "sitemap_url": "https://www.kamalshreeherbal.com.np/sitemap.xml",
+  "url_filter": "/product/",
+  "niche_type": "herbal",
+  "location": "Nepal",
+  "delivery_note": "Authentic handcrafted herbal skincare, dental & haircare products delivered across Kathmandu and nationwide in Nepal.",
+  "disclaimer": "Always perform a quick skin patch test before trying new botanical skincare or haircare formulations.",
+  "count_per_day": 5
+}
