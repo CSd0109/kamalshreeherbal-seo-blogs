@@ -4,7 +4,12 @@
     "https://www.kamalshreeherbal.com.np/product/kamal-shree-complete-family-care-gift-hamper/",
     "https://www.kamalshreeherbal.com.np/product/shree-herbal-honey-almond-body-lotion-230ml/",
     "https://www.kamalshreeherbal.com.np/product/shree-herbal-eggprotein-shampoo-hair-therapy-500ml/",
-    "https://www.kamalshreeherbal.com.np/product/shree-herbal-body-massage-oil-relief-refreshment-100ml/"
+    "https://www.kamalshreeherbal.com.np/product/shree-herbal-body-massage-oil-relief-refreshment-100ml/",
+    "https://www.kamalshreeherbal.com.np/product/shree-herbal-karishma-anti-spot-face-cream-facewash-10g/",
+    "https://www.kamalshreeherbal.com.np/product/shree-herbal-dant-kanti-ayurvedic-toothpaste-100g/",
+    "https://www.kamalshreeherbal.com.np/product/shree-herbal-pure-himalayan-botanical-attar-10ml/",
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-neem-daily-wash-ayurvedic-soap/",
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-coffee-scrub-soap/"
   ],
   "history": [
     {
@@ -36,6 +41,36 @@
       "name": "Shree Herbal श्री मालिस तेल (Body Massage Oil - Relief & Refreshment 100ml)",
       "file": "products/shree-herbal-body-massage-oil-relief-refreshment-100ml.md",
       "url": "https://www.kamalshreeherbal.com.np/product/shree-herbal-body-massage-oil-relief-refreshment-100ml/"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Shree Herbal Karishma Cream & Medicated Face Wash (Anti Spot Face Cream 10g)",
+      "file": "products/shree-herbal-karishma-anti-spot-face-cream-facewash-10g.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/shree-herbal-karishma-anti-spot-face-cream-facewash-10g/"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Shree Herbal Dant Kanti Ayurvedic Toothpaste (Complete Dental Care 100g)",
+      "file": "products/shree-herbal-dant-kanti-ayurvedic-toothpaste-100g.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/shree-herbal-dant-kanti-ayurvedic-toothpaste-100g/"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Shree Herbal Pure Himalayan Botanical Attar (Non-Alcoholic Perfume Oil 10ml)",
+      "file": "products/shree-herbal-pure-himalayan-botanical-attar-10ml.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/shree-herbal-pure-himalayan-botanical-attar-10ml/"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Kamal Shree Neem Daily Wash Ayurvedic Soap (100g)",
+      "file": "products/kamal-shree-neem-daily-wash-ayurvedic-soap.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-neem-daily-wash-ayurvedic-soap/"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Kamal Shree Daily Wash Coffee Scrub Soap (100g)",
+      "file": "products/kamal-shree-daily-wash-coffee-scrub-soap.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-coffee-scrub-soap/"
     }
   ]
 }
