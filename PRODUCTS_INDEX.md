@@ -1,9 +1,14 @@
-# Kamal Shree Herbal — Complete SEO Product Guides Index (10 Products)
+# Kamal Shree Herbal — Complete SEO Product Guides Index (15 Products)
 
 Official Store: **[https://www.kamalshreeherbal.com.np/](https://www.kamalshreeherbal.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-24 | **Kamal Shree Titepati Natural Herbal Ayurvedic Soap (100g)** | NPR 160 | [Read Guide](./products/kamal-shree-titepati-natural-herbal-soap.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-titepati-natural-herbal-soap/) |
+| 2026-12-24 | **Kamal Shree Premium Ayurvedic Herbal Soap (Translucent Amber Bar)** | NPR 160 | [Read Guide](./products/kamal-shree-premium-ayurvedic-herbal-soap-translucent.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-premium-ayurvedic-herbal-soap-translucent/) |
+| 2026-12-24 | **Kamal Shree Daily Wash Multani Mitti Clarifying Soap (100g)** | NPR 160 | [Read Guide](./products/kamal-shree-daily-wash-multani-mitti-clarifying-soap.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-multani-mitti-clarifying-soap/) |
+| 2026-12-24 | **Kamal Shree Daily Wash Milk & Honey / Rose Soap (100g)** | NPR 160 | [Read Guide](./products/kamal-shree-daily-wash-milk-honey-rose-soap.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-milk-honey-rose-soap/) |
+| 2026-12-24 | **Kamal Shree Daily Wash Aloe Vera & Lemon Peel Soap (100g)** | NPR 160 | [Read Guide](./products/kamal-shree-daily-wash-aloe-vera-lemon-peel-soap.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-aloe-vera-lemon-peel-soap/) |
 | 2026-12-23 | **Shree Herbal श्री मालिस तेल (Body Massage Oil - Relief & Refreshment 100ml)** | NPR 500 | [Read Guide](./products/shree-herbal-body-massage-oil-relief-refreshment-100ml.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/shree-herbal-body-massage-oil-relief-refreshment-100ml/) |
 | 2026-12-23 | **Shree Herbal Pure Himalayan Botanical Attar (Non-Alcoholic Perfume Oil 10ml)** | NPR 350 | [Read Guide](./products/shree-herbal-pure-himalayan-botanical-attar-10ml.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/shree-herbal-pure-himalayan-botanical-attar-10ml/) |
 | 2026-12-23 | **Shree Herbal Karishma Cream & Medicated Face Wash (Anti Spot Face Cream 10g)** | NPR 395 | [Read Guide](./products/shree-herbal-karishma-anti-spot-face-cream-facewash-10g.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/shree-herbal-karishma-anti-spot-face-cream-facewash-10g/) |

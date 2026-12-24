@@ -9,7 +9,12 @@
     "https://www.kamalshreeherbal.com.np/product/shree-herbal-dant-kanti-ayurvedic-toothpaste-100g/",
     "https://www.kamalshreeherbal.com.np/product/shree-herbal-pure-himalayan-botanical-attar-10ml/",
     "https://www.kamalshreeherbal.com.np/product/kamal-shree-neem-daily-wash-ayurvedic-soap/",
-    "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-coffee-scrub-soap/"
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-coffee-scrub-soap/",
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-milk-honey-rose-soap/",
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-aloe-vera-lemon-peel-soap/",
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-multani-mitti-clarifying-soap/",
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-titepati-natural-herbal-soap/",
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-premium-ayurvedic-herbal-soap-translucent/"
   ],
   "history": [
     {
@@ -71,6 +76,36 @@
       "name": "Kamal Shree Daily Wash Coffee Scrub Soap (100g)",
       "file": "products/kamal-shree-daily-wash-coffee-scrub-soap.md",
       "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-coffee-scrub-soap/"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Kamal Shree Daily Wash Milk & Honey / Rose Soap (100g)",
+      "file": "products/kamal-shree-daily-wash-milk-honey-rose-soap.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-milk-honey-rose-soap/"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Kamal Shree Daily Wash Aloe Vera & Lemon Peel Soap (100g)",
+      "file": "products/kamal-shree-daily-wash-aloe-vera-lemon-peel-soap.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-aloe-vera-lemon-peel-soap/"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Kamal Shree Daily Wash Multani Mitti Clarifying Soap (100g)",
+      "file": "products/kamal-shree-daily-wash-multani-mitti-clarifying-soap.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-multani-mitti-clarifying-soap/"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Kamal Shree Titepati Natural Herbal Ayurvedic Soap (100g)",
+      "file": "products/kamal-shree-titepati-natural-herbal-soap.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-titepati-natural-herbal-soap/"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Kamal Shree Premium Ayurvedic Herbal Soap (Translucent Amber Bar)",
+      "file": "products/kamal-shree-premium-ayurvedic-herbal-soap-translucent.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-premium-ayurvedic-herbal-soap-translucent/"
     }
   ]
 }
