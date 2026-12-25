@@ -14,7 +14,12 @@
     "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-aloe-vera-lemon-peel-soap/",
     "https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-multani-mitti-clarifying-soap/",
     "https://www.kamalshreeherbal.com.np/product/kamal-shree-titepati-natural-herbal-soap/",
-    "https://www.kamalshreeherbal.com.np/product/kamal-shree-premium-ayurvedic-herbal-soap-translucent/"
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-premium-ayurvedic-herbal-soap-translucent/",
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-pure-natural-herbal-soap-solid-bar/",
+    "https://www.kamalshreeherbal.com.np/product/homemade-orange-whitening-organic-soap-cureology/",
+    "https://www.kamalshreeherbal.com.np/product/handcrafted-dried-orange-slice-glycerin-soap/",
+    "https://www.kamalshreeherbal.com.np/product/gloria-vitamin-c-kojic-brightening-herbal-soap/",
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6/"
   ],
   "history": [
     {
@@ -106,6 +111,36 @@
       "name": "Kamal Shree Premium Ayurvedic Herbal Soap (Translucent Amber Bar)",
       "file": "products/kamal-shree-premium-ayurvedic-herbal-soap-translucent.md",
       "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-premium-ayurvedic-herbal-soap-translucent/"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Kamal Shree Pure Natural Herbal Soap (Artisan Cured Bar with Gift Box)",
+      "file": "products/kamal-shree-pure-natural-herbal-soap-solid-bar.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-pure-natural-herbal-soap-solid-bar/"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Homemade Orange Whitening Organic Soap (Cureology by Sams)",
+      "file": "products/homemade-orange-whitening-organic-soap-cureology.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/homemade-orange-whitening-organic-soap-cureology/"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Handcrafted Dried Orange Slice Glycerin Soap",
+      "file": "products/handcrafted-dried-orange-slice-glycerin-soap.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/handcrafted-dried-orange-slice-glycerin-soap/"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Gloria Vitamin C & Kojic Brightening Herbal Soap",
+      "file": "products/gloria-vitamin-c-kojic-brightening-herbal-soap.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/gloria-vitamin-c-kojic-brightening-herbal-soap/"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Kamal Shree Handcrafted Herbal Soap Assorted Basket (Pack of 6)",
+      "file": "products/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6/"
     }
   ]
 }

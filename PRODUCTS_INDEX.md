@@ -1,9 +1,14 @@
-# Kamal Shree Herbal — Complete SEO Product Guides Index (15 Products)
+# Kamal Shree Herbal — Complete SEO Product Guides Index (20 Products)
 
 Official Store: **[https://www.kamalshreeherbal.com.np/](https://www.kamalshreeherbal.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-25 | **Kamal Shree Pure Natural Herbal Soap (Artisan Cured Bar with Gift Box)** | NPR 160 | [Read Guide](./products/kamal-shree-pure-natural-herbal-soap-solid-bar.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-pure-natural-herbal-soap-solid-bar/) |
+| 2026-12-25 | **Kamal Shree Handcrafted Herbal Soap Assorted Basket (Pack of 6)** | NPR 750 | [Read Guide](./products/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6/) |
+| 2026-12-25 | **Homemade Orange Whitening Organic Soap (Cureology by Sams)** | NPR 160 | [Read Guide](./products/homemade-orange-whitening-organic-soap-cureology.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/homemade-orange-whitening-organic-soap-cureology/) |
+| 2026-12-25 | **Handcrafted Dried Orange Slice Glycerin Soap** | NPR 160 | [Read Guide](./products/handcrafted-dried-orange-slice-glycerin-soap.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/handcrafted-dried-orange-slice-glycerin-soap/) |
+| 2026-12-25 | **Gloria Vitamin C & Kojic Brightening Herbal Soap** | NPR 160 | [Read Guide](./products/gloria-vitamin-c-kojic-brightening-herbal-soap.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/gloria-vitamin-c-kojic-brightening-herbal-soap/) |
 | 2026-12-24 | **Kamal Shree Titepati Natural Herbal Ayurvedic Soap (100g)** | NPR 160 | [Read Guide](./products/kamal-shree-titepati-natural-herbal-soap.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-titepati-natural-herbal-soap/) |
 | 2026-12-24 | **Kamal Shree Premium Ayurvedic Herbal Soap (Translucent Amber Bar)** | NPR 160 | [Read Guide](./products/kamal-shree-premium-ayurvedic-herbal-soap-translucent.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-premium-ayurvedic-herbal-soap-translucent/) |
 | 2026-12-24 | **Kamal Shree Daily Wash Multani Mitti Clarifying Soap (100g)** | NPR 160 | [Read Guide](./products/kamal-shree-daily-wash-multani-mitti-clarifying-soap.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-multani-mitti-clarifying-soap/) |
