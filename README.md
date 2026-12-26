@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **Kamal Shree Herbal*
 
 ---
 
-## Latest Product SEO Guides (20 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (25 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-26 | **४ अजनबी: एक सुपरमार्केट और खाने की अनोखी चुनौती! (Special Edition Gourmet Hamper)** | NPR 850 | [Read Guide](./products/4-strangers-supermarket-food-challenge-nepal.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/4-strangers-supermarket-food-challenge-nepal/) |
+| 2026-12-26 | **it:fu Protein UP FAST SHAMPOO (480ml)** | NPR 750 | [Read Guide](./products/it-fu-protein-up-fast-shampoo-bamboo-extract.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/it-fu-protein-up-fast-shampoo-bamboo-extract/) |
+| 2026-12-26 | **Yves Rocher DENSITÉ Au Lupin Blanc Fortifying Shampoo (300ml)** | NPR 990 | [Read Guide](./products/yves-rocher-densite-lupin-blanc-fortifying-shampoo.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/yves-rocher-densite-lupin-blanc-fortifying-shampoo/) |
+| 2026-12-26 | **Kamal Shree Handcrafted Herbal Hair Growth Shampoo & Scalp Wash** | NPR 390 | [Read Guide](./products/kamal-shree-handcrafted-herbal-hair-growth-shampoo-scalp-wash.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-handcrafted-herbal-hair-growth-shampoo-scalp-wash/) |
+| 2026-12-26 | **KUS CULTURE Super Hydrating Shampoo (500ml)** | NPR 1050 | [Read Guide](./products/kus-culture-super-hydrating-shampoo.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/kus-culture-super-hydrating-shampoo/) |
 | 2026-12-25 | **Kamal Shree Pure Natural Herbal Soap (Artisan Cured Bar with Gift Box)** | NPR 160 | [Read Guide](./products/kamal-shree-pure-natural-herbal-soap-solid-bar.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-pure-natural-herbal-soap-solid-bar/) |
 | 2026-12-25 | **Kamal Shree Handcrafted Herbal Soap Assorted Basket (Pack of 6)** | NPR 750 | [Read Guide](./products/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6/) |
 | 2026-12-25 | **Homemade Orange Whitening Organic Soap (Cureology by Sams)** | NPR 160 | [Read Guide](./products/homemade-orange-whitening-organic-soap-cureology.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/homemade-orange-whitening-organic-soap-cureology/) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **Kamal Shree Herbal*
 | 2026-12-23 | **Shree Herbal Karishma Cream & Medicated Face Wash (Anti Spot Face Cream 10g)** | NPR 395 | [Read Guide](./products/shree-herbal-karishma-anti-spot-face-cream-facewash-10g.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/shree-herbal-karishma-anti-spot-face-cream-facewash-10g/) |
 | 2026-12-23 | **Shree Herbal Honey Body Lotion (Honey Almond Intense Moisturizer 230ml)** | NPR 380 | [Read Guide](./products/shree-herbal-honey-almond-body-lotion-230ml.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/shree-herbal-honey-almond-body-lotion-230ml/) |
 | 2026-12-23 | **Shree Herbal Eggprotein Shampoo (Hair Therapy - Silky & Smooth 500ml)** | NPR 500 | [Read Guide](./products/shree-herbal-eggprotein-shampoo-hair-therapy-500ml.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/shree-herbal-eggprotein-shampoo-hair-therapy-500ml/) |
-| 2026-12-23 | **Shree Herbal Dant Kanti Ayurvedic Toothpaste (Complete Dental Care 100g)** | NPR 160 | [Read Guide](./products/shree-herbal-dant-kanti-ayurvedic-toothpaste-100g.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/shree-herbal-dant-kanti-ayurvedic-toothpaste-100g/) |
-| 2026-12-23 | **Rani Neem Herbal Toothpaste (Complete Oral Care - Tightens Gums & Fights Germs 175g)** | NPR 195 | [Read Guide](./products/rani-neem-herbal-toothpaste-175g-complete-oral-care.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/rani-neem-herbal-toothpaste-175g-complete-oral-care/) |
-| 2026-12-23 | **Kamal Shree Neem Daily Wash Ayurvedic Soap (100g)** | NPR 160 | [Read Guide](./products/kamal-shree-neem-daily-wash-ayurvedic-soap.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-neem-daily-wash-ayurvedic-soap/) |
-| 2026-12-23 | **Kamal Shree Herbal Complete Family Care Gift Hamper (Full Ayurvedic Range)** | NPR 1990 | [Read Guide](./products/kamal-shree-complete-family-care-gift-hamper.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-complete-family-care-gift-hamper/) |
-| 2026-12-23 | **Kamal Shree Daily Wash Coffee Scrub Soap (100g)** | NPR 160 | [Read Guide](./products/kamal-shree-daily-wash-coffee-scrub-soap.md) | [Order / View ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-daily-wash-coffee-scrub-soap/) |
 
 ---
 
-## Pillar Buying Guides & Blogs (4 live in `blogs/`)
+## Pillar Buying Guides & Blogs (5 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-26 | **Herbal Shampoo Price In Nepal (2026 Buying Guide, Features & Tips)** | `herbal shampoo price in nepal` | [Read Guide](./blogs/herbal-shampoo-price-in-nepal.md) |
 | 2026-12-25 | **Multani Mitti Soap Benefits For Oily Skin: Benefits, Ingredients & Daily Routine Guide in Nepal** | `multani mitti soap benefits for oily skin` | [Read Guide](./blogs/multani-mitti-soap-benefits-for-oily-skin.md) |
 | 2026-12-24 | **Neem Ayurvedic Soap Benefits For Acne Nepal: Benefits, Ingredients & Daily Routine Guide in Nepal** | `neem ayurvedic soap benefits for acne nepal` | [Read Guide](./blogs/neem-ayurvedic-soap-benefits-for-acne-nepal.md) |
 | 2026-12-23 | **Rosemary Hair Growth Oil Benefits Nepal: Benefits, Ingredients & Daily Routine Guide in Nepal** | `rosemary hair growth oil benefits nepal` | [Read Guide](./blogs/rosemary-hair-growth-oil-benefits-nepal.md) |

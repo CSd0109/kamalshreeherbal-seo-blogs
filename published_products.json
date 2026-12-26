@@ -19,7 +19,12 @@
     "https://www.kamalshreeherbal.com.np/product/homemade-orange-whitening-organic-soap-cureology/",
     "https://www.kamalshreeherbal.com.np/product/handcrafted-dried-orange-slice-glycerin-soap/",
     "https://www.kamalshreeherbal.com.np/product/gloria-vitamin-c-kojic-brightening-herbal-soap/",
-    "https://www.kamalshreeherbal.com.np/product/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6/"
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6/",
+    "https://www.kamalshreeherbal.com.np/product/kamal-shree-handcrafted-herbal-hair-growth-shampoo-scalp-wash/",
+    "https://www.kamalshreeherbal.com.np/product/4-strangers-supermarket-food-challenge-nepal/",
+    "https://www.kamalshreeherbal.com.np/product/it-fu-protein-up-fast-shampoo-bamboo-extract/",
+    "https://www.kamalshreeherbal.com.np/product/yves-rocher-densite-lupin-blanc-fortifying-shampoo/",
+    "https://www.kamalshreeherbal.com.np/product/kus-culture-super-hydrating-shampoo/"
   ],
   "history": [
     {
@@ -141,6 +146,36 @@
       "name": "Kamal Shree Handcrafted Herbal Soap Assorted Basket (Pack of 6)",
       "file": "products/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6.md",
       "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6/"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Kamal Shree Handcrafted Herbal Hair Growth Shampoo & Scalp Wash",
+      "file": "products/kamal-shree-handcrafted-herbal-hair-growth-shampoo-scalp-wash.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/kamal-shree-handcrafted-herbal-hair-growth-shampoo-scalp-wash/"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "४ अजनबी: एक सुपरमार्केट और खाने की अनोखी चुनौती! (Special Edition Gourmet Hamper)",
+      "file": "products/4-strangers-supermarket-food-challenge-nepal.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/4-strangers-supermarket-food-challenge-nepal/"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "it:fu Protein UP FAST SHAMPOO (480ml)",
+      "file": "products/it-fu-protein-up-fast-shampoo-bamboo-extract.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/it-fu-protein-up-fast-shampoo-bamboo-extract/"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Yves Rocher DENSITÉ Au Lupin Blanc Fortifying Shampoo (300ml)",
+      "file": "products/yves-rocher-densite-lupin-blanc-fortifying-shampoo.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/yves-rocher-densite-lupin-blanc-fortifying-shampoo/"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "KUS CULTURE Super Hydrating Shampoo (500ml)",
+      "file": "products/kus-culture-super-hydrating-shampoo.md",
+      "url": "https://www.kamalshreeherbal.com.np/product/kus-culture-super-hydrating-shampoo/"
     }
   ]
 }

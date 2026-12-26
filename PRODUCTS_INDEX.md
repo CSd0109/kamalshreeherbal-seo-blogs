@@ -1,9 +1,14 @@
-# Kamal Shree Herbal — Complete SEO Product Guides Index (20 Products)
+# Kamal Shree Herbal — Complete SEO Product Guides Index (25 Products)
 
 Official Store: **[https://www.kamalshreeherbal.com.np/](https://www.kamalshreeherbal.com.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-26 | **४ अजनबी: एक सुपरमार्केट और खाने की अनोखी चुनौती! (Special Edition Gourmet Hamper)** | NPR 850 | [Read Guide](./products/4-strangers-supermarket-food-challenge-nepal.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/4-strangers-supermarket-food-challenge-nepal/) |
+| 2026-12-26 | **it:fu Protein UP FAST SHAMPOO (480ml)** | NPR 750 | [Read Guide](./products/it-fu-protein-up-fast-shampoo-bamboo-extract.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/it-fu-protein-up-fast-shampoo-bamboo-extract/) |
+| 2026-12-26 | **Yves Rocher DENSITÉ Au Lupin Blanc Fortifying Shampoo (300ml)** | NPR 990 | [Read Guide](./products/yves-rocher-densite-lupin-blanc-fortifying-shampoo.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/yves-rocher-densite-lupin-blanc-fortifying-shampoo/) |
+| 2026-12-26 | **Kamal Shree Handcrafted Herbal Hair Growth Shampoo & Scalp Wash** | NPR 390 | [Read Guide](./products/kamal-shree-handcrafted-herbal-hair-growth-shampoo-scalp-wash.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-handcrafted-herbal-hair-growth-shampoo-scalp-wash/) |
+| 2026-12-26 | **KUS CULTURE Super Hydrating Shampoo (500ml)** | NPR 1050 | [Read Guide](./products/kus-culture-super-hydrating-shampoo.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kus-culture-super-hydrating-shampoo/) |
 | 2026-12-25 | **Kamal Shree Pure Natural Herbal Soap (Artisan Cured Bar with Gift Box)** | NPR 160 | [Read Guide](./products/kamal-shree-pure-natural-herbal-soap-solid-bar.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-pure-natural-herbal-soap-solid-bar/) |
 | 2026-12-25 | **Kamal Shree Handcrafted Herbal Soap Assorted Basket (Pack of 6)** | NPR 750 | [Read Guide](./products/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/kamal-shree-handcrafted-soap-assorted-basket-pack-of-6/) |
 | 2026-12-25 | **Homemade Orange Whitening Organic Soap (Cureology by Sams)** | NPR 160 | [Read Guide](./products/homemade-orange-whitening-organic-soap-cureology.md) | [View Product ↗](https://www.kamalshreeherbal.com.np/product/homemade-orange-whitening-organic-soap-cureology/) |
